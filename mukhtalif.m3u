@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا خرج طيران العربية من الأردن؟" tvg-logo="https://i.ytimg.com/vi/9DG134ylQU0/hqdefault.jpg",لماذا خرج طيران العربية من الأردن؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=9DG134ylQU0&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تأشيرة عمرة تلقائية مع تذكرتك" tvg-logo="https://i.ytimg.com/vi/UHXgw8wjtT4/hqdefault.jpg",تأشيرة عمرة تلقائية مع تذكرتك
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=UHXgw8wjtT4&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا اشترت طيران الإمارات طائرات عمرها 15 سنة؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/0HRGenFkbzM/hqdefault.jpg",لماذا اشترت طيران الإمارات طائرات عمرها 15 سنة؟ | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=0HRGenFkbzM&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=mRwBnWsYs9o&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا توقفت حركة الطيران في أمريكا لأكثر من 4 ساعات؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/8Ux_87LZW88/hqdefault.jpg",لماذا توقفت حركة الطيران في أمريكا لأكثر من 4 ساعات؟ | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=8Ux_87LZW88&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ما هو الـ Go Around؟" tvg-logo="https://i.ytimg.com/vi/s4IaUYa3Z5o/hqdefault.jpg",ما هو الـ Go Around؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=s4IaUYa3Z5o&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="المسافة واحدة والسعر يتضاعف؟" tvg-logo="https://i.ytimg.com/vi/6LEvWnE5NjY/hqdefault.jpg",المسافة واحدة والسعر يتضاعف؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=6LEvWnE5NjY&itag=18&local=true
