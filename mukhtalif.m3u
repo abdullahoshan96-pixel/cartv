@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هيثرو يفصل دلتا عن شريكتها فيرجن!" tvg-logo="https://i.ytimg.com/vi/DK9H2UNxDBs/hqdefault.jpg",هيثرو يفصل دلتا عن شريكتها فيرجن!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=DK9H2UNxDBs&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="بطاقتك الائتمانية لم تعد تدخلك الصالة!" tvg-logo="https://i.ytimg.com/vi/fmdBkblSEtc/hqdefault.jpg",بطاقتك الائتمانية لم تعد تدخلك الصالة!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=fmdBkblSEtc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا يرفض الطيارون كاميرات القمرة؟" tvg-logo="https://i.ytimg.com/vi/TyhkailMV38/hqdefault.jpg",لماذا يرفض الطيارون كاميرات القمرة؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=TyhkailMV38&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=rMHRe6QZG_A&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل تتقاسم شركات الطيران الوجهات؟" tvg-logo="https://i.ytimg.com/vi/Pee4zkHlnTA/hqdefault.jpg",هل تتقاسم شركات الطيران الوجهات؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=Pee4zkHlnTA&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ألف محاولة اتصال كل 4 ثواني!!" tvg-logo="https://i.ytimg.com/vi/x4iT0XaJC_8/hqdefault.jpg",ألف محاولة اتصال كل 4 ثواني!!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=x4iT0XaJC_8&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الذكاء الاصطناعي يتحكم في أميالك!" tvg-logo="https://i.ytimg.com/vi/JLHYCQDiZ5M/hqdefault.jpg",الذكاء الاصطناعي يتحكم في أميالك!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=JLHYCQDiZ5M&itag=18&local=true
