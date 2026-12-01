@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا يرفض الطيارون كاميرات القمرة؟" tvg-logo="https://i.ytimg.com/vi/TyhkailMV38/hqdefault.jpg",لماذا يرفض الطيارون كاميرات القمرة؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=TyhkailMV38&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="من أنجح شركات الطيران وأرباحها 1%!" tvg-logo="https://i.ytimg.com/vi/W2dZu4KPk98/hqdefault.jpg",من أنجح شركات الطيران وأرباحها 1%!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=W2dZu4KPk98&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا خرج طيران العربية من الأردن؟" tvg-logo="https://i.ytimg.com/vi/9DG134ylQU0/hqdefault.jpg",لماذا خرج طيران العربية من الأردن؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=9DG134ylQU0&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=x4iT0XaJC_8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الذكاء الاصطناعي يتحكم في أميالك!" tvg-logo="https://i.ytimg.com/vi/JLHYCQDiZ5M/hqdefault.jpg",الذكاء الاصطناعي يتحكم في أميالك!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=JLHYCQDiZ5M&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="سعر التذكرة حسب بياناتك!" tvg-logo="https://i.ytimg.com/vi/mRwBnWsYs9o/hqdefault.jpg",سعر التذكرة حسب بياناتك!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=mRwBnWsYs9o&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا توقفت حركة الطيران في أمريكا لأكثر من 4 ساعات؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/8Ux_87LZW88/hqdefault.jpg",لماذا توقفت حركة الطيران في أمريكا لأكثر من 4 ساعات؟ | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=8Ux_87LZW88&itag=18&local=true
