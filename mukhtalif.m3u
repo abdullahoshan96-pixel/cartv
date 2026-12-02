@@ -1,4 +1,13 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الخطوط التركية ومطار لبنان الجديد" tvg-logo="https://i.ytimg.com/vi/xVbJtOHzSZg/hqdefault.jpg",الخطوط التركية ومطار لبنان الجديد
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=xVbJtOHzSZg&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="قرار هندي يضيق على الناقلات الخليجية" tvg-logo="https://i.ytimg.com/vi/uiEiTwWpVZQ/hqdefault.jpg",قرار هندي يضيق على الناقلات الخليجية
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=uiEiTwWpVZQ&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لبنان يصدّر الطيارين للعالم" tvg-logo="https://i.ytimg.com/vi/O_Kz9KuhTWg/hqdefault.jpg",لبنان يصدّر الطيارين للعالم
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=O_Kz9KuhTWg&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هيثرو يفصل دلتا عن شريكتها فيرجن!" tvg-logo="https://i.ytimg.com/vi/DK9H2UNxDBs/hqdefault.jpg",هيثرو يفصل دلتا عن شريكتها فيرجن!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=DK9H2UNxDBs&itag=18&local=true
@@ -35,12 +44,3 @@ https://yewtu.be/latest_version?id=abplvs_CEmI&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل يحق للطيار رفض الطيران مع زميله؟" tvg-logo="https://i.ytimg.com/vi/1THfy3P6jGE/hqdefault.jpg",هل يحق للطيار رفض الطيران مع زميله؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=1THfy3P6jGE&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أسئلة المتابعين 2: لماذا لا توجد كاميرات في قمرة القيادة؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/ZB8hnn6aUpE/hqdefault.jpg",أسئلة المتابعين 2: لماذا لا توجد كاميرات في قمرة القيادة؟ | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=ZB8hnn6aUpE&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="عودة قوية للبويينغ بأرباح ضخمة" tvg-logo="https://i.ytimg.com/vi/rMHRe6QZG_A/hqdefault.jpg",عودة قوية للبويينغ بأرباح ضخمة
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=rMHRe6QZG_A&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل تتقاسم شركات الطيران الوجهات؟" tvg-logo="https://i.ytimg.com/vi/Pee4zkHlnTA/hqdefault.jpg",هل تتقاسم شركات الطيران الوجهات؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Pee4zkHlnTA&itag=18&local=true
