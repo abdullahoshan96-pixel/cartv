@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="موجة رسوم مطارات قادمة يدفعها الراكب" tvg-logo="https://i.ytimg.com/vi/Sk3ZBbwstLQ/hqdefault.jpg",موجة رسوم مطارات قادمة يدفعها الراكب
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=Sk3ZBbwstLQ&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ما معنى MEL في الطيران؟" tvg-logo="https://i.ytimg.com/vi/O_ZVTTEjrT8/hqdefault.jpg",ما معنى MEL في الطيران؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=O_ZVTTEjrT8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الخطوط التركية ومطار لبنان الجديد" tvg-logo="https://i.ytimg.com/vi/xVbJtOHzSZg/hqdefault.jpg",الخطوط التركية ومطار لبنان الجديد
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=xVbJtOHzSZg&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=fHyjFdaL6to&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا مولت طيران ناس شركة خدمات أرضية؟" tvg-logo="https://i.ytimg.com/vi/tUWLqe2WfEE/hqdefault.jpg",لماذا مولت طيران ناس شركة خدمات أرضية؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=tUWLqe2WfEE&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="كلب بجانبك في الطائرة.. ما هو حقك؟" tvg-logo="https://i.ytimg.com/vi/abplvs_CEmI/hqdefault.jpg",كلب بجانبك في الطائرة.. ما هو حقك؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=abplvs_CEmI&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل يحق للطيار رفض الطيران مع زميله؟" tvg-logo="https://i.ytimg.com/vi/1THfy3P6jGE/hqdefault.jpg",هل يحق للطيار رفض الطيران مع زميله؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=1THfy3P6jGE&itag=18&local=true
