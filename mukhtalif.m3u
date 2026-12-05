@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="السعودية أم الإمارات أم طيران الرياض" tvg-logo="https://i.ytimg.com/vi/XsgFUm2sFxM/hqdefault.jpg",السعودية أم الإمارات أم طيران الرياض
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=XsgFUm2sFxM&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="موجة رسوم مطارات قادمة يدفعها الراكب" tvg-logo="https://i.ytimg.com/vi/Sk3ZBbwstLQ/hqdefault.jpg",موجة رسوم مطارات قادمة يدفعها الراكب
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=Sk3ZBbwstLQ&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=Ge74huVXVlc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهي ادارة الطيران الفيدرالية FAA ؟" tvg-logo="https://i.ytimg.com/vi/fHyjFdaL6to/hqdefault.jpg",ماهي ادارة الطيران الفيدرالية FAA ؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=fHyjFdaL6to&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا مولت طيران ناس شركة خدمات أرضية؟" tvg-logo="https://i.ytimg.com/vi/tUWLqe2WfEE/hqdefault.jpg",لماذا مولت طيران ناس شركة خدمات أرضية؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=tUWLqe2WfEE&itag=18&local=true
