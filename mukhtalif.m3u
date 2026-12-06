@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أكبر 5 شركات طيران في أفريقيا بعدد المقاعد" tvg-logo="https://i.ytimg.com/vi/xZQZA-HcfQY/hqdefault.jpg",أكبر 5 شركات طيران في أفريقيا بعدد المقاعد
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=xZQZA-HcfQY&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طياران يلتقيان لأول مرة في القمرة!" tvg-logo="https://i.ytimg.com/vi/xuTolLeWNr4/hqdefault.jpg",طياران يلتقيان لأول مرة في القمرة!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=xuTolLeWNr4&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=W2dZu4KPk98&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا خرج طيران العربية من الأردن؟" tvg-logo="https://i.ytimg.com/vi/9DG134ylQU0/hqdefault.jpg",لماذا خرج طيران العربية من الأردن؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=9DG134ylQU0&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تأشيرة عمرة تلقائية مع تذكرتك" tvg-logo="https://i.ytimg.com/vi/UHXgw8wjtT4/hqdefault.jpg",تأشيرة عمرة تلقائية مع تذكرتك
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=UHXgw8wjtT4&itag=18&local=true
