@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طياران يلتقيان لأول مرة في القمرة!" tvg-logo="https://i.ytimg.com/vi/xuTolLeWNr4/hqdefault.jpg",طياران يلتقيان لأول مرة في القمرة!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=xuTolLeWNr4&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="آخر حصون العصر الذهبي للطيران!" tvg-logo="https://i.ytimg.com/vi/TpNzzEKqyWo/hqdefault.jpg",آخر حصون العصر الذهبي للطيران!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=TpNzzEKqyWo&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z9cm_gwzdI8/hqdefault.jpg",لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=Z9cm_gwzdI8&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=9DG134ylQU0&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تأشيرة عمرة تلقائية مع تذكرتك" tvg-logo="https://i.ytimg.com/vi/UHXgw8wjtT4/hqdefault.jpg",تأشيرة عمرة تلقائية مع تذكرتك
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=UHXgw8wjtT4&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا اشترت طيران الإمارات طائرات عمرها 15 سنة؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/0HRGenFkbzM/hqdefault.jpg",لماذا اشترت طيران الإمارات طائرات عمرها 15 سنة؟ | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=0HRGenFkbzM&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مميزات الـ Global Entry على الـ Preclearance" tvg-logo="https://i.ytimg.com/vi/Ge74huVXVlc/hqdefault.jpg",مميزات الـ Global Entry على الـ Preclearance
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Ge74huVXVlc&itag=18&local=true
