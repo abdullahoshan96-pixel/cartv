@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تمتلئ رحلات عمّان كل خميس؟" tvg-logo="https://i.ytimg.com/vi/d4s8sb4L4FQ/hqdefault.jpg",لماذا تمتلئ رحلات عمّان كل خميس؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=d4s8sb4L4FQ&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تغيير اسم الإقليم الجوي السعودي في 2027!" tvg-logo="https://i.ytimg.com/vi/cPyihPkmr50/hqdefault.jpg",تغيير اسم الإقليم الجوي السعودي في 2027!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=cPyihPkmr50&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أكبر 5 شركات طيران في أفريقيا بعدد المقاعد" tvg-logo="https://i.ytimg.com/vi/xZQZA-HcfQY/hqdefault.jpg",أكبر 5 شركات طيران في أفريقيا بعدد المقاعد
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=xZQZA-HcfQY&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=fmdBkblSEtc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا يرفض الطيارون كاميرات القمرة؟" tvg-logo="https://i.ytimg.com/vi/TyhkailMV38/hqdefault.jpg",لماذا يرفض الطيارون كاميرات القمرة؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=TyhkailMV38&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="من أنجح شركات الطيران وأرباحها 1%!" tvg-logo="https://i.ytimg.com/vi/W2dZu4KPk98/hqdefault.jpg",من أنجح شركات الطيران وأرباحها 1%!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=W2dZu4KPk98&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا خرج طيران العربية من الأردن؟" tvg-logo="https://i.ytimg.com/vi/9DG134ylQU0/hqdefault.jpg",لماذا خرج طيران العربية من الأردن؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=9DG134ylQU0&itag=18&local=true
