@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تكلف المدارج كل هذه المبالغ!" tvg-logo="https://i.ytimg.com/vi/8oGKibXG9fc/hqdefault.jpg",لماذا تكلف المدارج كل هذه المبالغ!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=8oGKibXG9fc&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="رحلات صينية يصورك فيها حراس!" tvg-logo="https://i.ytimg.com/vi/JJGBodIwI78/hqdefault.jpg",رحلات صينية يصورك فيها حراس!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=JJGBodIwI78&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تمتلئ رحلات عمّان كل خميس؟" tvg-logo="https://i.ytimg.com/vi/d4s8sb4L4FQ/hqdefault.jpg",لماذا تمتلئ رحلات عمّان كل خميس؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=d4s8sb4L4FQ&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=O_Kz9KuhTWg&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هيثرو يفصل دلتا عن شريكتها فيرجن!" tvg-logo="https://i.ytimg.com/vi/DK9H2UNxDBs/hqdefault.jpg",هيثرو يفصل دلتا عن شريكتها فيرجن!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=DK9H2UNxDBs&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="بطاقتك الائتمانية لم تعد تدخلك الصالة!" tvg-logo="https://i.ytimg.com/vi/fmdBkblSEtc/hqdefault.jpg",بطاقتك الائتمانية لم تعد تدخلك الصالة!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=fmdBkblSEtc&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا يرفض الطيارون كاميرات القمرة؟" tvg-logo="https://i.ytimg.com/vi/TyhkailMV38/hqdefault.jpg",لماذا يرفض الطيارون كاميرات القمرة؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=TyhkailMV38&itag=18&local=true
