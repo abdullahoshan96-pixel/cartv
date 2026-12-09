@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تراهن مصر للطيران على الترانزيت؟" tvg-logo="https://i.ytimg.com/vi/InzIa1LmJuM/hqdefault.jpg",لماذا تراهن مصر للطيران على الترانزيت؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=InzIa1LmJuM&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مقعد درجة الأعمال نحو الممر أم النافذة؟" tvg-logo="https://i.ytimg.com/vi/JnZ7CvC8DLA/hqdefault.jpg",مقعد درجة الأعمال نحو الممر أم النافذة؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=JnZ7CvC8DLA&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تكلف المدارج كل هذه المبالغ!" tvg-logo="https://i.ytimg.com/vi/8oGKibXG9fc/hqdefault.jpg",لماذا تكلف المدارج كل هذه المبالغ!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=8oGKibXG9fc&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=xVbJtOHzSZg&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="قرار هندي يضيق على الناقلات الخليجية" tvg-logo="https://i.ytimg.com/vi/uiEiTwWpVZQ/hqdefault.jpg",قرار هندي يضيق على الناقلات الخليجية
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=uiEiTwWpVZQ&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لبنان يصدّر الطيارين للعالم" tvg-logo="https://i.ytimg.com/vi/O_Kz9KuhTWg/hqdefault.jpg",لبنان يصدّر الطيارين للعالم
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=O_Kz9KuhTWg&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هيثرو يفصل دلتا عن شريكتها فيرجن!" tvg-logo="https://i.ytimg.com/vi/DK9H2UNxDBs/hqdefault.jpg",هيثرو يفصل دلتا عن شريكتها فيرجن!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=DK9H2UNxDBs&itag=18&local=true
