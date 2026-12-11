@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="شركة طيران أمريكية تلوّح ببيع أثاثها!" tvg-logo="https://i.ytimg.com/vi/VoM-uUFcX5A/hqdefault.jpg",شركة طيران أمريكية تلوّح ببيع أثاثها!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=VoM-uUFcX5A&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تذكرة باكستانية… وطائرة سعودية!" tvg-logo="https://i.ytimg.com/vi/w48c2dNG0gc/hqdefault.jpg",تذكرة باكستانية… وطائرة سعودية!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=w48c2dNG0gc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تراهن مصر للطيران على الترانزيت؟" tvg-logo="https://i.ytimg.com/vi/InzIa1LmJuM/hqdefault.jpg",لماذا تراهن مصر للطيران على الترانزيت؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=InzIa1LmJuM&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=Sk3ZBbwstLQ&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ما معنى MEL في الطيران؟" tvg-logo="https://i.ytimg.com/vi/O_ZVTTEjrT8/hqdefault.jpg",ما معنى MEL في الطيران؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=O_ZVTTEjrT8&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الخطوط التركية ومطار لبنان الجديد" tvg-logo="https://i.ytimg.com/vi/xVbJtOHzSZg/hqdefault.jpg",الخطوط التركية ومطار لبنان الجديد
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=xVbJtOHzSZg&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="قرار هندي يضيق على الناقلات الخليجية" tvg-logo="https://i.ytimg.com/vi/uiEiTwWpVZQ/hqdefault.jpg",قرار هندي يضيق على الناقلات الخليجية
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=uiEiTwWpVZQ&itag=18&local=true
