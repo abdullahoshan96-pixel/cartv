@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟" tvg-logo="https://i.ytimg.com/vi/AA0TtaqxPwU/hqdefault.jpg",أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=AA0TtaqxPwU&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الصندوق الأسود: لماذا لا يبث مباشرة؟!" tvg-logo="https://i.ytimg.com/vi/4826A03nWR4/hqdefault.jpg",الصندوق الأسود: لماذا لا يبث مباشرة؟!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=4826A03nWR4&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="شركة طيران أمريكية تلوّح ببيع أثاثها!" tvg-logo="https://i.ytimg.com/vi/VoM-uUFcX5A/hqdefault.jpg",شركة طيران أمريكية تلوّح ببيع أثاثها!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=VoM-uUFcX5A&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=Z9cm_gwzdI8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="السعودية أم الإمارات أم طيران الرياض" tvg-logo="https://i.ytimg.com/vi/XsgFUm2sFxM/hqdefault.jpg",السعودية أم الإمارات أم طيران الرياض
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=XsgFUm2sFxM&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="موجة رسوم مطارات قادمة يدفعها الراكب" tvg-logo="https://i.ytimg.com/vi/Sk3ZBbwstLQ/hqdefault.jpg",موجة رسوم مطارات قادمة يدفعها الراكب
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Sk3ZBbwstLQ&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ما معنى MEL في الطيران؟" tvg-logo="https://i.ytimg.com/vi/O_ZVTTEjrT8/hqdefault.jpg",ما معنى MEL في الطيران؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=O_ZVTTEjrT8&itag=18&local=true
