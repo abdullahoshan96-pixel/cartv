@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z4AV89zhdAk/hqdefault.jpg",هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=Z4AV89zhdAk&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟" tvg-logo="https://i.ytimg.com/vi/AA0TtaqxPwU/hqdefault.jpg",أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=AA0TtaqxPwU&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=TpNzzEKqyWo&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z9cm_gwzdI8/hqdefault.jpg",لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=Z9cm_gwzdI8&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="السعودية أم الإمارات أم طيران الرياض" tvg-logo="https://i.ytimg.com/vi/XsgFUm2sFxM/hqdefault.jpg",السعودية أم الإمارات أم طيران الرياض
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=XsgFUm2sFxM&itag=18&local=true
