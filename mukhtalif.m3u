@@ -1,4 +1,13 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهو Turn around ؟" tvg-logo="https://i.ytimg.com/vi/ysnuiPF9L3w/hqdefault.jpg",ماهو Turn around ؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=ysnuiPF9L3w&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أقدم خمس شركات طيران عربية" tvg-logo="https://i.ytimg.com/vi/i3bqaSHAuVQ/hqdefault.jpg",أقدم خمس شركات طيران عربية
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=i3bqaSHAuVQ&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهو Block Time ؟" tvg-logo="https://i.ytimg.com/vi/CHhZU1BaN-U/hqdefault.jpg",ماهو Block Time ؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=CHhZU1BaN-U&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z4AV89zhdAk/hqdefault.jpg",هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=Z4AV89zhdAk&itag=18&local=true
@@ -35,12 +44,3 @@ https://yewtu.be/latest_version?id=cPyihPkmr50&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أكبر 5 شركات طيران في أفريقيا بعدد المقاعد" tvg-logo="https://i.ytimg.com/vi/xZQZA-HcfQY/hqdefault.jpg",أكبر 5 شركات طيران في أفريقيا بعدد المقاعد
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=xZQZA-HcfQY&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طياران يلتقيان لأول مرة في القمرة!" tvg-logo="https://i.ytimg.com/vi/xuTolLeWNr4/hqdefault.jpg",طياران يلتقيان لأول مرة في القمرة!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=xuTolLeWNr4&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="آخر حصون العصر الذهبي للطيران!" tvg-logo="https://i.ytimg.com/vi/TpNzzEKqyWo/hqdefault.jpg",آخر حصون العصر الذهبي للطيران!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=TpNzzEKqyWo&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z9cm_gwzdI8/hqdefault.jpg",لماذا تحتاج الخطوط الباكستانية إلى طائرات سعودية؟ | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Z9cm_gwzdI8&itag=18&local=true
