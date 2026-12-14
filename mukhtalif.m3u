@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مطب مفاجئ… والسبب طائرة أخرى!" tvg-logo="https://i.ytimg.com/vi/mZaZZtx9aho/hqdefault.jpg",مطب مفاجئ… والسبب طائرة أخرى!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=mZaZZtx9aho&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طائرة بلا طيارين ولا مضيفين!" tvg-logo="https://i.ytimg.com/vi/InkWu9swbu8/hqdefault.jpg",طائرة بلا طيارين ولا مضيفين!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=InkWu9swbu8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهو Turn around ؟" tvg-logo="https://i.ytimg.com/vi/ysnuiPF9L3w/hqdefault.jpg",ماهو Turn around ؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=ysnuiPF9L3w&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=JJGBodIwI78&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تمتلئ رحلات عمّان كل خميس؟" tvg-logo="https://i.ytimg.com/vi/d4s8sb4L4FQ/hqdefault.jpg",لماذا تمتلئ رحلات عمّان كل خميس؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=d4s8sb4L4FQ&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="تغيير اسم الإقليم الجوي السعودي في 2027!" tvg-logo="https://i.ytimg.com/vi/cPyihPkmr50/hqdefault.jpg",تغيير اسم الإقليم الجوي السعودي في 2027!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=cPyihPkmr50&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أكبر 5 شركات طيران في أفريقيا بعدد المقاعد" tvg-logo="https://i.ytimg.com/vi/xZQZA-HcfQY/hqdefault.jpg",أكبر 5 شركات طيران في أفريقيا بعدد المقاعد
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=xZQZA-HcfQY&itag=18&local=true
