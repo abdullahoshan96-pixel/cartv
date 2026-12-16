@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مصر للطيران تعود إلى دمشق بعد ١٥ عامًا!" tvg-logo="https://i.ytimg.com/vi/OQZQha2cHc8/hqdefault.jpg",مصر للطيران تعود إلى دمشق بعد ١٥ عامًا!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=OQZQha2cHc8&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="سرير بالسياحية بـ1000 ريال!" tvg-logo="https://i.ytimg.com/vi/4x3EAUyS4Oc/hqdefault.jpg",سرير بالسياحية بـ1000 ريال!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=4x3EAUyS4Oc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="إسطنبول تُسقط هيثرو عن العرش!" tvg-logo="https://i.ytimg.com/vi/KUKQaQAaa6o/hqdefault.jpg",إسطنبول تُسقط هيثرو عن العرش!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=KUKQaQAaa6o&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=InzIa1LmJuM&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مقعد درجة الأعمال نحو الممر أم النافذة؟" tvg-logo="https://i.ytimg.com/vi/JnZ7CvC8DLA/hqdefault.jpg",مقعد درجة الأعمال نحو الممر أم النافذة؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=JnZ7CvC8DLA&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تكلف المدارج كل هذه المبالغ!" tvg-logo="https://i.ytimg.com/vi/8oGKibXG9fc/hqdefault.jpg",لماذا تكلف المدارج كل هذه المبالغ!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=8oGKibXG9fc&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="رحلات صينية يصورك فيها حراس!" tvg-logo="https://i.ytimg.com/vi/JJGBodIwI78/hqdefault.jpg",رحلات صينية يصورك فيها حراس!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=JJGBodIwI78&itag=18&local=true
