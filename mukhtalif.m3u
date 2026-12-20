@@ -1,4 +1,13 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل تلحق المغربية بكأس العالم؟" tvg-logo="https://i.ytimg.com/vi/JEZrkaZOmxE/hqdefault.jpg",هل تلحق المغربية بكأس العالم؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=JEZrkaZOmxE&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل ترفع شركات الطيران سعر التذكرة عليك شخصيًا؟" tvg-logo="https://i.ytimg.com/vi/N0HoPwN-yf0/hqdefault.jpg",هل ترفع شركات الطيران سعر التذكرة عليك شخصيًا؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=N0HoPwN-yf0&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!" tvg-logo="https://i.ytimg.com/vi/clD8tsUmpSA/hqdefault.jpg",حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=clD8tsUmpSA&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="«كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/X5sVMaE5kTw/hqdefault.jpg",«كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=X5sVMaE5kTw&itag=18&local=true
@@ -35,12 +44,3 @@ https://yewtu.be/latest_version?id=i3bqaSHAuVQ&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهو Block Time ؟" tvg-logo="https://i.ytimg.com/vi/CHhZU1BaN-U/hqdefault.jpg",ماهو Block Time ؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=CHhZU1BaN-U&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Z4AV89zhdAk/hqdefault.jpg",هل بدأت الهند معركة ضد الناقلات الخليجية؟ | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Z4AV89zhdAk&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟" tvg-logo="https://i.ytimg.com/vi/AA0TtaqxPwU/hqdefault.jpg",أيرلندا عاصمة تأجير الطائرات في العالم.. لماذا؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=AA0TtaqxPwU&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الصندوق الأسود: لماذا لا يبث مباشرة؟!" tvg-logo="https://i.ytimg.com/vi/4826A03nWR4/hqdefault.jpg",الصندوق الأسود: لماذا لا يبث مباشرة؟!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=4826A03nWR4&itag=18&local=true
