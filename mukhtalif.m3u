@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="عضوية ذهبية بـ150 دولار فقط!" tvg-logo="https://i.ytimg.com/vi/lg-K31evHj8/hqdefault.jpg",عضوية ذهبية بـ150 دولار فقط!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=lg-K31evHj8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طيارو المغربية يتخرجون من القوات الجوية!" tvg-logo="https://i.ytimg.com/vi/5_mZU961vPU/hqdefault.jpg",طيارو المغربية يتخرجون من القوات الجوية!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=5_mZU961vPU&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=InkWu9swbu8&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماهو Turn around ؟" tvg-logo="https://i.ytimg.com/vi/ysnuiPF9L3w/hqdefault.jpg",ماهو Turn around ؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=ysnuiPF9L3w&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أقدم خمس شركات طيران عربية" tvg-logo="https://i.ytimg.com/vi/i3bqaSHAuVQ/hqdefault.jpg",أقدم خمس شركات طيران عربية
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=i3bqaSHAuVQ&itag=18&local=true
