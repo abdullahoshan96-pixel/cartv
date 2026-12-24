@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="سؤال محرج لرئيس لاتام عن دبي!" tvg-logo="https://i.ytimg.com/vi/XnVqm0n00Ns/hqdefault.jpg",سؤال محرج لرئيس لاتام عن دبي!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=XnVqm0n00Ns&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="رئيس رايان إير يتوقع إفلاس ويز إير!" tvg-logo="https://i.ytimg.com/vi/6J2PVemjddU/hqdefault.jpg",رئيس رايان إير يتوقع إفلاس ويز إير!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=6J2PVemjddU&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=4x3EAUyS4Oc&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="إسطنبول تُسقط هيثرو عن العرش!" tvg-logo="https://i.ytimg.com/vi/KUKQaQAaa6o/hqdefault.jpg",إسطنبول تُسقط هيثرو عن العرش!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=KUKQaQAaa6o&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مطب مفاجئ… والسبب طائرة أخرى!" tvg-logo="https://i.ytimg.com/vi/mZaZZtx9aho/hqdefault.jpg",مطب مفاجئ… والسبب طائرة أخرى!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=mZaZZtx9aho&itag=18&local=true
