@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ما الذي أوقع بوينغ في ورطة جديدة؟" tvg-logo="https://i.ytimg.com/vi/cPwKelMiQg0/hqdefault.jpg",ما الذي أوقع بوينغ في ورطة جديدة؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=cPwKelMiQg0&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="بوينغ تتعثر مجددًا: ماذا يحدث لطائرة 777X؟ | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/Cgm8WTBV1AA/hqdefault.jpg",بوينغ تتعثر مجددًا: ماذا يحدث لطائرة 777X؟ | بودكاست أميال
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=Cgm8WTBV1AA&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="غموض في خدمة حماية السعر بتطبيق المطار" tvg-logo="https://i.ytimg.com/vi/UUyKCH8G8Gk/hqdefault.jpg",غموض في خدمة حماية السعر بتطبيق المطار
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=UUyKCH8G8Gk&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=pIav-WbznEo&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="عادت زيمبابوي إلى لندن… ثم سُحبت الطائرة!" tvg-logo="https://i.ytimg.com/vi/uvxXlcnf3_s/hqdefault.jpg",عادت زيمبابوي إلى لندن… ثم سُحبت الطائرة!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=uvxXlcnf3_s&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="مصر للطيران تعود إلى دمشق بعد ١٥ عامًا!" tvg-logo="https://i.ytimg.com/vi/OQZQha2cHc8/hqdefault.jpg",مصر للطيران تعود إلى دمشق بعد ١٥ عامًا!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=OQZQha2cHc8&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="سرير بالسياحية بـ1000 ريال!" tvg-logo="https://i.ytimg.com/vi/4x3EAUyS4Oc/hqdefault.jpg",سرير بالسياحية بـ1000 ريال!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=4x3EAUyS4Oc&itag=18&local=true
