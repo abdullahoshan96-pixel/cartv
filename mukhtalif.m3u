@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="نسخة خاصة من 747 صنعتها بوينغ لليابان" tvg-logo="https://i.ytimg.com/vi/6kko4MEE8Yg/hqdefault.jpg",نسخة خاصة من 747 صنعتها بوينغ لليابان
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=6kko4MEE8Yg&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل تخسر ناقلات الخليج حصة الترانزيت؟" tvg-logo="https://i.ytimg.com/vi/KoUq5Uu03Ew/hqdefault.jpg",هل تخسر ناقلات الخليج حصة الترانزيت؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=KoUq5Uu03Ew&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="أكثر ٥ مسارات جوية ازدحامًا في العالم" tvg-logo="https://i.ytimg.com/vi/dxHvSoJHlvA/hqdefault.jpg",أكثر ٥ مسارات جوية ازدحامًا في العالم
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=dxHvSoJHlvA&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=clD8tsUmpSA&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/X5sVMaE5kTw/hqdefault.jpg",كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=X5sVMaE5kTw&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ليش طيارة الشحن ممكن تشتغل ٤٠ سنة؟" tvg-logo="https://i.ytimg.com/vi/Uz0d71mqLGU/hqdefault.jpg",ليش طيارة الشحن ممكن تشتغل ٤٠ سنة؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=Uz0d71mqLGU&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل يستحق مقعد السياحية الممتازة فرق السعر؟" tvg-logo="https://i.ytimg.com/vi/pIav-WbznEo/hqdefault.jpg",هل يستحق مقعد السياحية الممتازة فرق السعر؟
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=pIav-WbznEo&itag=18&local=true
