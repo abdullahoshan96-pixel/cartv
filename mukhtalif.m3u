@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="الإمارات والاتحاد تقلّصان حضورهما في أمريكا" tvg-logo="https://i.ytimg.com/vi/3ESRFz0Hk8s/hqdefault.jpg",الإمارات والاتحاد تقلّصان حضورهما في أمريكا
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=3ESRFz0Hk8s&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا لا تراهن الاتحاد على السياحية الممتازة؟" tvg-logo="https://i.ytimg.com/vi/NIEzVvZbYMM/hqdefault.jpg",لماذا لا تراهن الاتحاد على السياحية الممتازة؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=NIEzVvZbYMM&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=JEZrkaZOmxE&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="هل ترفع شركات الطيران سعر التذكرة عليك شخصيًا؟" tvg-logo="https://i.ytimg.com/vi/N0HoPwN-yf0/hqdefault.jpg",هل ترفع شركات الطيران سعر التذكرة عليك شخصيًا؟
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=N0HoPwN-yf0&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!" tvg-logo="https://i.ytimg.com/vi/clD8tsUmpSA/hqdefault.jpg",حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=clD8tsUmpSA&itag=18&local=true
