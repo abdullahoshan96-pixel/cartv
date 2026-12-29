@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا لا تراهن الاتحاد على السياحية الممتازة؟" tvg-logo="https://i.ytimg.com/vi/NIEzVvZbYMM/hqdefault.jpg",لماذا لا تراهن الاتحاد على السياحية الممتازة؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=NIEzVvZbYMM&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="نسخة خاصة من 747 صنعتها بوينغ لليابان" tvg-logo="https://i.ytimg.com/vi/6kko4MEE8Yg/hqdefault.jpg",نسخة خاصة من 747 صنعتها بوينغ لليابان
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=6kko4MEE8Yg&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=N0HoPwN-yf0&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!" tvg-logo="https://i.ytimg.com/vi/clD8tsUmpSA/hqdefault.jpg",حجزت رحلتها… ومُنعت من السفر بسبب الترانزيت!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=clD8tsUmpSA&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال" tvg-logo="https://i.ytimg.com/vi/X5sVMaE5kTw/hqdefault.jpg",كواليس ملتقى ميلان: هل تفلس شركات الطيران الأوروبية | بودكاست أميال
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=X5sVMaE5kTw&itag=18&local=true
