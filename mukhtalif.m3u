@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طيران ناس يعيد رحلات أبها–القاهرة" tvg-logo="https://i.ytimg.com/vi/DR57lUTTgAQ/hqdefault.jpg",طيران ناس يعيد رحلات أبها–القاهرة
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=DR57lUTTgAQ&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="دلتا وألاسكا… من شراكة إلى منافسة في سياتل" tvg-logo="https://i.ytimg.com/vi/dKgmy3DQBvA/hqdefault.jpg",دلتا وألاسكا… من شراكة إلى منافسة في سياتل
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=dKgmy3DQBvA&itag=18&local=true
@@ -41,6 +44,3 @@ https://yewtu.be/latest_version?id=TAPwhfslLHM&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="عضوية ذهبية بـ150 دولار فقط!" tvg-logo="https://i.ytimg.com/vi/lg-K31evHj8/hqdefault.jpg",عضوية ذهبية بـ150 دولار فقط!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=lg-K31evHj8&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طيارو المغربية يتخرجون من القوات الجوية!" tvg-logo="https://i.ytimg.com/vi/5_mZU961vPU/hqdefault.jpg",طيارو المغربية يتخرجون من القوات الجوية!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=5_mZU961vPU&itag=18&local=true
