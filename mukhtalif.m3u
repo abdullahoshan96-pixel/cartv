@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="ماذا يضيف طيران العربية إلى السوق السعودي؟" tvg-logo="https://i.ytimg.com/vi/7Z8TDxhLlR8/hqdefault.jpg",ماذا يضيف طيران العربية إلى السوق السعودي؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=7Z8TDxhLlR8&itag=18&local=true
+#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="لماذا تعلن الخطوط السعودية عن خدماتها قبل توفرها؟" tvg-logo="https://i.ytimg.com/vi/YG8iNbrBcmA/hqdefault.jpg",لماذا تعلن الخطوط السعودية عن خدماتها قبل توفرها؟
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://yewtu.be/latest_version?id=YG8iNbrBcmA&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="طيران ناس يعيد رحلات أبها–القاهرة" tvg-logo="https://i.ytimg.com/vi/DR57lUTTgAQ/hqdefault.jpg",طيران ناس يعيد رحلات أبها–القاهرة
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=DR57lUTTgAQ&itag=18&local=true
@@ -38,9 +44,3 @@ https://yewtu.be/latest_version?id=XnVqm0n00Ns&itag=18&local=true
 #EXTINF:-1 group-title="إذاعة مختلف" tvg-name="رئيس رايان إير يتوقع إفلاس ويز إير!" tvg-logo="https://i.ytimg.com/vi/6J2PVemjddU/hqdefault.jpg",رئيس رايان إير يتوقع إفلاس ويز إير!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://yewtu.be/latest_version?id=6J2PVemjddU&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="شركة سعودية تحذر الهند بالمعاملة بالمثل" tvg-logo="https://i.ytimg.com/vi/TAPwhfslLHM/hqdefault.jpg",شركة سعودية تحذر الهند بالمعاملة بالمثل
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=TAPwhfslLHM&itag=18&local=true
-#EXTINF:-1 group-title="إذاعة مختلف" tvg-name="عضوية ذهبية بـ150 دولار فقط!" tvg-logo="https://i.ytimg.com/vi/lg-K31evHj8/hqdefault.jpg",عضوية ذهبية بـ150 دولار فقط!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://yewtu.be/latest_version?id=lg-K31evHj8&itag=18&local=true
